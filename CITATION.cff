@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the Data Descriptor below."
+title: "Complete genome and pangenome of the methanogen Methanothermobacter sp. KEPCO-2: code and tables"
+type: software
+license: MIT
+repository-code: "https://github.com/darsha-crypto/methanothermobacter-kepco2-genome"
+authors:
+  - family-names: Prabhaharan
+    given-names: Darsha
+    affiliation: "Department of Chemical Engineering, Hanyang University, Seoul, Republic of Korea"
+  - family-names: Kim
+    given-names: Hyunjin
+    affiliation: "Department of Geosciences, University of Tübingen, Tübingen, Germany"
+  - family-names: Jeon
+    given-names: Byeoung Seong
+    affiliation: "Center of Convergence Bioceramic Materials, Korea Institute of Ceramic Engineering & Technology, Cheongju, Republic of Korea"
+  - family-names: Sang
+    given-names: Byoung-In
+    affiliation: "Department of Chemical Engineering, Hanyang University, Seoul, Republic of Korea"
+keywords: [Methanothermobacter, methanogen, archaea, genome, pangenome, PacBio, KBase, biomethanation]
+preferred-citation:
+  type: article
+  title: "Complete genome and pangenome of the methanogen Methanothermobacter sp. KEPCO-2"
+  journal: "Scientific Data"
+  year: 2026
+  authors:
+    - family-names: Prabhaharan
+      given-names: Darsha
+    - family-names: Kim
+      given-names: Hyunjin
+    - family-names: Jeon
+      given-names: Byeoung Seong
+    - family-names: Sang
+      given-names: Byoung-In

@@ -1,0 +1,127 @@
+query	reference	ANI_percent	matched_fragments	total_query_fragments
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter wolfeii SIV6	99.4859	529	548
+Methanothermobacter wolfeii SIV6	Methanothermobacter wolfeii BSEL-1	99.4415	530	562
+Methanothermobacter wolfeii SIV6	Methanothermobacter sp. THM-1	99.1488	539	562
+Methanothermobacter sp. THM-1	Methanothermobacter wolfeii SIV6	99.1098	540	574
+Methanothermobacter sp. THM-1	Methanothermobacter wolfeii BSEL-1	99.0219	512	574
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter sp. THM-1	99.0045	516	548
+Methanothermobacter defluvii DSM 7466	Methanothermobacter thermautotrophicus Delta H	97.4552	534	567
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter defluvii DSM 7466	97.4401	540	583
+Methanothermobacter marburgensis Clermont	Methanothermobacter sp. KEPCO-1	97.3714	528	567
+Methanothermobacter sp. KEPCO-1	Methanothermobacter marburgensis Marburg	97.3175	522	580
+Methanothermobacter marburgensis Marburg	Methanothermobacter sp. KEPCO-1	97.2536	525	545
+Methanothermobacter sp. KEPCO-1	Methanothermobacter marburgensis Clermont	97.2255	535	580
+Methanothermobacter sp. THM-2	Methanothermobacter sp. KEPCO-1	96.8566	529	565
+Methanothermobacter sp. KEPCO-1	Methanothermobacter sp. THM-2	96.829	530	580
+Methanothermobacter marburgensis Clermont	Methanothermobacter marburgensis Marburg	96.8171	514	567
+Methanothermobacter sp. THM-2	Methanothermobacter marburgensis Marburg	96.7624	520	565
+Methanothermobacter sp. THM-2	Methanothermobacter marburgensis Clermont	96.6572	522	565
+Methanothermobacter marburgensis Marburg	Methanothermobacter sp. THM-2	96.6402	522	545
+Methanothermobacter marburgensis Marburg	Methanothermobacter marburgensis Clermont	96.6354	523	545
+Methanothermobacter marburgensis Clermont	Methanothermobacter sp. THM-2	96.5766	529	567
+Methanothermobacter marburgensis Marburg	Methanothermobacter sp. KEPCO-2	96.0376	507	545
+Methanothermobacter sp. KEPCO-2	Methanothermobacter marburgensis Marburg	96.0164	511	574
+Methanothermobacter sp. KEPCO-2	Methanothermobacter marburgensis Clermont	95.8982	528	574
+Methanothermobacter marburgensis Clermont	Methanothermobacter sp. KEPCO-2	95.8879	526	567
+Methanothermobacter sp. KEPCO-2	Methanothermobacter sp. KEPCO-1	95.8825	513	574
+Methanothermobacter sp. KEPCO-1	Methanothermobacter sp. KEPCO-2	95.826	525	580
+Methanothermobacter sp. THM-2	Methanothermobacter sp. KEPCO-2	95.4924	524	565
+Methanothermobacter sp. KEPCO-2	Methanothermobacter sp. THM-2	95.4656	525	574
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter sp. CaT2	94.5576	502	583
+Methanothermobacter sp. CaT2	Methanothermobacter defluvii DSM 7466	94.4775	502	576
+Methanothermobacter defluvii DSM 7466	Methanothermobacter sp. CaT2	94.4708	493	567
+Methanothermobacter sp. CaT2	Methanothermobacter thermautotrophicus Delta H	94.33	513	576
+Methanothermobacter sp. THM-2	Methanothermobacter sp. CaT2	86.7782	445	565
+Methanothermobacter marburgensis Marburg	Methanothermobacter sp. CaT2	86.6935	437	545
+Methanothermobacter sp. CaT2	Methanothermobacter sp. THM-2	86.6851	454	576
+Methanothermobacter sp. CaT2	Methanothermobacter sp. KEPCO-1	86.579	467	576
+Methanothermobacter sp. CaT2	Methanothermobacter marburgensis Clermont	86.5709	456	576
+Methanothermobacter sp. KEPCO-1	Methanothermobacter sp. CaT2	86.5635	473	580
+Methanothermobacter sp. CaT2	Methanothermobacter marburgensis Marburg	86.549	446	576
+Methanothermobacter marburgensis Clermont	Methanothermobacter sp. CaT2	86.5163	449	567
+Methanothermobacter sp. CaT2	Methanothermobacter sp. KEPCO-2	86.42	456	576
+Methanothermobacter sp. KEPCO-2	Methanothermobacter sp. CaT2	86.323	449	574
+Methanothermobacter marburgensis Marburg	Methanothermobacter thermautotrophicus Delta H	82.9408	416	545
+Methanothermobacter defluvii DSM 7466	Methanothermobacter marburgensis Marburg	82.8367	413	567
+Methanothermobacter marburgensis Marburg	Methanothermobacter defluvii DSM 7466	82.8183	416	545
+Methanothermobacter defluvii DSM 7466	Methanothermobacter marburgensis Clermont	82.7667	421	567
+Methanothermobacter sp. THM-2	Methanothermobacter thermautotrophicus Delta H	82.7549	414	565
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter marburgensis Marburg	82.7452	420	583
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter marburgensis Clermont	82.7143	423	583
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter sp. THM-2	82.6619	423	583
+Methanothermobacter sp. KEPCO-1	Methanothermobacter thermautotrophicus Delta H	82.6585	432	580
+Methanothermobacter sp. THM-2	Methanothermobacter defluvii DSM 7466	82.6345	408	565
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter sp. KEPCO-1	82.63	431	583
+Methanothermobacter defluvii DSM 7466	Methanothermobacter sp. THM-2	82.5927	415	567
+Methanothermobacter defluvii DSM 7466	Methanothermobacter sp. KEPCO-1	82.5628	428	567
+Methanothermobacter marburgensis Clermont	Methanothermobacter defluvii DSM 7466	82.5361	434	567
+Methanothermobacter sp. KEPCO-1	Methanothermobacter defluvii DSM 7466	82.4477	436	580
+Methanothermobacter defluvii DSM 7466	Methanothermobacter sp. KEPCO-2	82.3384	418	567
+Methanothermobacter marburgensis Clermont	Methanothermobacter thermautotrophicus Delta H	82.2918	443	567
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter sp. KEPCO-2	82.274	427	583
+Methanothermobacter sp. KEPCO-2	Methanothermobacter defluvii DSM 7466	82.0855	436	574
+Methanothermobacter sp. KEPCO-2	Methanothermobacter thermautotrophicus Delta H	82.0617	431	574
+Methanothermobacter wolfeii SIV6	Methanothermobacter sp. THM-2	81.8954	367	562
+Methanothermobacter sp. THM-2	Methanothermobacter wolfeii BSEL-1	81.8253	367	565
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter defluvii DSM 7466	81.8221	377	548
+Methanothermobacter sp. THM-1	Methanothermobacter sp. THM-2	81.8048	356	574
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter sp. THM-2	81.78	378	548
+Methanothermobacter sp. THM-1	Methanothermobacter sp. CaT2	81.7528	372	574
+Methanothermobacter sp. THM-1	Methanothermobacter defluvii DSM 7466	81.7387	392	574
+Methanothermobacter sp. CaT2	Methanothermobacter sp. THM-1	81.6951	377	576
+Methanothermobacter defluvii DSM 7466	Methanothermobacter sp. THM-1	81.6879	388	567
+Methanothermobacter sp. THM-2	Methanothermobacter sp. THM-1	81.6557	374	565
+Methanothermobacter sp. THM-2	Methanothermobacter wolfeii SIV6	81.6365	377	565
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter marburgensis Clermont	81.6319	362	548
+Methanothermobacter sp. THM-1	Methanothermobacter marburgensis Marburg	81.6088	355	574
+Methanothermobacter wolfeii SIV6	Methanothermobacter defluvii DSM 7466	81.5582	380	562
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter marburgensis Marburg	81.532	346	548
+Methanothermobacter sp. THM-1	Methanothermobacter sp. KEPCO-1	81.5154	365	574
+Methanothermobacter defluvii DSM 7466	Methanothermobacter wolfeii BSEL-1	81.5039	395	567
+Methanothermobacter marburgensis Marburg	Methanothermobacter wolfeii BSEL-1	81.4547	363	545
+Methanothermobacter marburgensis Clermont	Methanothermobacter wolfeii BSEL-1	81.4368	366	567
+Methanothermobacter marburgensis Marburg	Methanothermobacter sp. THM-1	81.4141	358	545
+Methanothermobacter marburgensis Marburg	Methanothermobacter wolfeii SIV6	81.4136	359	545
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter sp. THM-1	81.4094	381	583
+Methanothermobacter wolfeii SIV6	Methanothermobacter sp. KEPCO-1	81.4056	368	562
+Methanothermobacter sp. KEPCO-1	Methanothermobacter sp. THM-1	81.4028	374	580
+Methanothermobacter wolfeii SIV6	Methanothermobacter marburgensis Marburg	81.3862	363	562
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter sp. KEPCO-1	81.3813	363	548
+Methanothermobacter wolfeii SIV6	Methanothermobacter sp. CaT2	81.339	379	562
+Methanothermobacter wolfeii SIV6	Methanothermobacter marburgensis Clermont	81.3273	367	562
+Methanothermobacter marburgensis Clermont	Methanothermobacter sp. THM-1	81.3008	355	567
+Methanothermobacter sp. THM-1	Methanothermobacter marburgensis Clermont	81.2772	354	574
+Methanothermobacter sp. THM-1	Methanothermobacter thermautotrophicus Delta H	81.2598	394	574
+Methanothermobacter sp. KEPCO-1	Methanothermobacter wolfeii BSEL-1	81.2408	374	580
+Methanothermobacter defluvii DSM 7466	Methanothermobacter wolfeii SIV6	81.2186	386	567
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter sp. CaT2	81.2165	371	548
+Methanothermobacter marburgensis Clermont	Methanothermobacter wolfeii SIV6	81.2028	372	567
+Methanothermobacter sp. CaT2	Methanothermobacter wolfeii SIV6	81.191	390	576
+Methanothermobacter sp. CaT2	Methanothermobacter wolfeii BSEL-1	81.1477	389	576
+Methanothermobacter sp. KEPCO-1	Methanothermobacter wolfeii SIV6	81.1424	382	580
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter thermautotrophicus Delta H	81.1079	385	548
+Methanothermobacter sp. THM-1	Methanothermobacter sp. KEPCO-2	81.1029	358	574
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter wolfeii BSEL-1	81.0751	391	583
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter wolfeii SIV6	81.0115	377	583
+Methanothermobacter sp. KEPCO-2	Methanothermobacter wolfeii SIV6	80.9902	357	574
+Methanothermobacter sp. KEPCO-2	Methanothermobacter sp. THM-1	80.9586	362	574
+Methanothermobacter wolfeii SIV6	Methanothermobacter sp. KEPCO-2	80.939	363	562
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter sp. KEPCO-2	80.9296	360	548
+Methanothermobacter wolfeii SIV6	Methanothermobacter thermautotrophicus Delta H	80.8789	389	562
+Methanothermobacter sp. KEPCO-2	Methanothermobacter wolfeii BSEL-1	80.8686	364	574
+Methanothermobacter tenebrarum RMAS	Methanothermobacter wolfeii SIV6	79.3622	68	497
+Methanothermobacter wolfeii SIV6	Methanothermobacter tenebrarum RMAS	79.3522	70	562
+Methanothermobacter wolfeii BSEL-1	Methanothermobacter tenebrarum RMAS	79.2138	64	548
+Methanothermobacter tenebrarum RMAS	Methanothermobacter wolfeii BSEL-1	79.1883	65	497
+Methanothermobacter tenebrarum RMAS	Methanothermobacter sp. THM-1	79.1328	63	497
+Methanothermobacter sp. THM-1	Methanothermobacter tenebrarum RMAS	78.3634	69	574
+Methanothermobacter tenebrarum RMAS	Methanothermobacter sp. THM-2	78.1677	53	497
+Methanothermobacter thermautotrophicus Delta H	Methanothermobacter tenebrarum RMAS	77.8325	54	583
+Methanothermobacter tenebrarum RMAS	Methanothermobacter sp. KEPCO-2	77.6768	56	497
+Methanothermobacter sp. CaT2	Methanothermobacter tenebrarum RMAS	77.6416	53	576
+Methanothermobacter sp. THM-2	Methanothermobacter tenebrarum RMAS	77.6372	57	565
+Methanothermobacter tenebrarum RMAS	Methanothermobacter sp. CaT2	77.5378	55	497
+Methanothermobacter tenebrarum RMAS	Methanothermobacter thermautotrophicus Delta H	77.3904	57	497
+Methanothermobacter defluvii DSM 7466	Methanothermobacter tenebrarum RMAS	77.2407	55	567
+Methanothermobacter tenebrarum RMAS	Methanothermobacter defluvii DSM 7466	77.2373	58	497
+Methanothermobacter sp. KEPCO-2	Methanothermobacter tenebrarum RMAS	77.2159	61	574

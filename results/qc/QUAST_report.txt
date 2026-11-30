@@ -1,0 +1,27 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                        Kepco2_polished.contigs
+# contigs (>= 0 bp)             1                      
+# contigs (>= 1000 bp)          1                      
+# contigs (>= 10000 bp)         1                      
+# contigs (>= 100000 bp)        1                      
+# contigs (>= 1000000 bp)       1                      
+Total length (>= 0 bp)          1722552                
+Total length (>= 1000 bp)       1722552                
+Total length (>= 10000 bp)      1722552                
+Total length (>= 100000 bp)     1722552                
+Total length (>= 1000000 bp)    1722552                
+# contigs                       1                      
+Largest contig                  1722552                
+Total length                    1722552                
+GC (%)                          48.70                  
+N50                             1722552                
+N75                             1722552                
+L50                             1                      
+L75                             1                      
+# N's per 100 kbp               0.00                   
+# predicted genes (unique)      1398                   
+# predicted genes (>= 0 bp)     1404 + 0 part          
+# predicted genes (>= 300 bp)   1324 + 0 part          
+# predicted genes (>= 1500 bp)  272 + 0 part           
+# predicted genes (>= 3000 bp)  41 + 0 part            

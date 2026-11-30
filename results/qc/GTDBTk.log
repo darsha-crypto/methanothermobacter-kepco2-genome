@@ -1,0 +1,20 @@
+[2026-11-30 02:40:25] INFO: GTDB-Tk v2.3.2
+[2026-11-30 02:40:25] INFO: gtdbtk classify_wf --out_dir /kb/module/work/tmp/temp_output/output/20261130_024025 --batchfile /kb/module/work/tmp/temp_output/gtdb_tk_file_input_kwn2v5yn.tmp --cpus 32 --min_perc_aa 10.0 --mash_db /data/r214/mash/gtdb_ref_sketch.msh
+[2026-11-30 02:40:25] INFO: Using GTDB-Tk reference data version r214: /data/r214
+[2026-11-30 02:40:26] INFO: Loading reference genomes.
+[2026-11-30 02:40:26] INFO: Using Mash version 2.3
+[2026-11-30 02:40:26] INFO: Creating Mash sketch file: /kb/module/work/tmp/temp_output/output/20261130_024025/classify/ani_screen/intermediate_results/mash/gtdbtk.user_query_sketch.msh
+[2026-11-30 02:40:26] INFO: Completed 1 genome in 0.05 seconds (21.03 genomes/second).
+[2026-11-30 02:40:26] INFO: Loading data from existing Mash sketch file: /data/r214/mash/gtdb_ref_sketch.msh
+[2026-11-30 02:40:29] INFO: Calculating Mash distances.
+[2026-11-30 02:40:33] INFO: Calculating ANI with FastANI v1.33.
+[2026-11-30 02:40:34] INFO: Completed 6 comparisons in 0.59 seconds (10.18 comparisons/second).
+[2026-11-30 02:40:34] INFO: Summary of results saved to: /kb/module/work/tmp/temp_output/output/20261130_024025/classify/ani_screen/gtdbtk.ar53.ani_summary.tsv
+[2026-11-30 02:40:34] INFO: 1 genome(s) have been classified using the ANI pre-screening step.
+[2026-11-30 02:40:34] INFO: Done.
+[2026-11-30 02:40:34] INFO: All genomes have been classified by the ANI screening step, Identify and Align steps will be skipped.
+[2026-11-30 02:40:34] INFO: Note that Tk classification mode is insufficient for publication of new taxonomic designations. New designations should be based on one or more de novo trees, an example of which can be produced by Tk in de novo mode.
+[2026-11-30 02:40:34] INFO: Done.
+[2026-11-30 02:40:35] INFO: Removing intermediate files.
+[2026-11-30 02:40:35] INFO: Intermediate files removed.
+[2026-11-30 02:40:35] INFO: Done.

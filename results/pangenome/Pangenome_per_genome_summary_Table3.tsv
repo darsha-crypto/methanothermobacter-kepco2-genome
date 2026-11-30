@@ -1,0 +1,13 @@
+Genome	Assembly accession	KBase ref	Genes	Genes in homolog families	Genes not in homolog families (singletons)	Homolog families	Protein-coding genes in pangenome	Gene families	Core families	Accessory families	Singleton families (genome-specific)	Genes in singleton families
+Methanothermobacter sp. KEPCO-2	GCA_041228365.1	194524/4/1	1770	1718	52	1677	1770	1729	1100	576	53	54
+Methanothermobacter sp. KEPCO-1	GCA_008033705.1	194524/102/1	1796	1754	42	1710	1772	1728	1100	601	27	36
+Methanothermobacter sp. THM-2	GCA_009917665.1	194524/101/1	1743	1612	131	1593	1639	1620	1100	493	27	27
+Methanothermobacter sp. THM-1	GCA_009914355.1	194524/129/1	1761	1654	107	1633	1675	1654	1100	532	22	23
+Methanothermobacter sp. CaT2	GCA_000828575.1	194524/95/1	1763	1718	45	1685	1742	1709	1100	584	25	26
+Methanothermobacter marburgensis Marburg	GCA_000145295.1	194524/105/1	1713	1660	53	1638	1681	1659	1100	538	21	21
+Methanothermobacter marburgensis Clermont	GCA_041928885.1	194524/267/1	1834	1760	74	1729	1834	1803	1100	629	74	74
+Methanothermobacter thermautotrophicus Delta H	GCA_027554905.1	194524/91/1	1797	1762	35	1728	1797	1763	1100	628	35	35
+Methanothermobacter defluvii DSM 7466	GCA_003385755.1	194524/92/1	1762	1720	42	1694	1734	1708	1100	594	14	14
+Methanothermobacter wolfeii BSEL-1	GCA_037786815.1	194524/97/1	1751	1689	62	1652	1746	1709	1100	552	57	57
+Methanothermobacter wolfeii SIV6	GCA_900095815.1	194524/107/1	1721	1634	87	1614	1647	1627	1100	514	13	13
+Methanothermobacter tenebrarum RMAS	GCA_023167465.1	194524/89/1	1589	1409	180	1380	1589	1560	1100	272	188	198

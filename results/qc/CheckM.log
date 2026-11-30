@@ -1,0 +1,34 @@
+[2026-11-30 02:35:06] INFO: CheckM v1.0.18
+[2026-11-30 02:35:06] INFO: checkm lineage_wf -t 4 --reduced_tree /kb/module/work/tmp/bins_1796006098564 /kb/module/work/tmp/output_1796006098564
+[2026-11-30 02:35:06] INFO: [CheckM - tree] Placing bins in reference genome tree.
+[2026-11-30 02:35:06] INFO: Identifying marker genes in 1 bins with 4 threads:
+[2026-11-30 02:35:22] INFO: Saving HMM info to file.
+[2026-11-30 02:35:22] INFO: Calculating genome statistics for 1 bins with 4 threads:
+[2026-11-30 02:35:22] INFO: Extracting marker genes to align.
+[2026-11-30 02:35:22] INFO: Parsing HMM hits to marker genes:
+[2026-11-30 02:35:22] INFO: Extracting 43 HMMs with 4 threads:
+[2026-11-30 02:35:22] INFO: Aligning 43 marker genes with 4 threads:
+[2026-11-30 02:35:22] INFO: Reading marker alignment files.
+[2026-11-30 02:35:22] INFO: Concatenating alignments.
+[2026-11-30 02:35:22] INFO: Placing 1 bins into the genome tree with pplacer (be patient).
+[2026-11-30 02:36:49] INFO: { Current stage: 0:01:42.843 || Total: 0:01:42.843 }
+[2026-11-30 02:36:49] INFO: [CheckM - lineage_set] Inferring lineage-specific marker sets.
+[2026-11-30 02:36:49] INFO: Reading HMM info from file.
+[2026-11-30 02:36:49] INFO: Parsing HMM hits to marker genes:
+[2026-11-30 02:36:49] INFO: Determining marker sets for each genome bin.
+[2026-11-30 02:36:50] INFO: Marker set written to: /kb/module/work/tmp/output_1796006098564/lineage.ms
+[2026-11-30 02:36:50] INFO: { Current stage: 0:00:00.443 || Total: 0:01:43.287 }
+[2026-11-30 02:36:50] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2026-11-30 02:36:50] INFO: Identifying marker genes in 1 bins with 4 threads:
+[2026-11-30 02:38:02] INFO: Saving HMM info to file.
+[2026-11-30 02:38:02] INFO: { Current stage: 0:01:12.458 || Total: 0:02:55.746 }
+[2026-11-30 02:38:02] INFO: Parsing HMM hits to marker genes:
+[2026-11-30 02:38:02] INFO: Aligning marker genes with multiple hits in a single bin:
+[2026-11-30 02:38:02] INFO: { Current stage: 0:00:00.397 || Total: 0:02:56.143 }
+[2026-11-30 02:38:02] INFO: Calculating genome statistics for 1 bins with 4 threads:
+[2026-11-30 02:38:02] INFO: { Current stage: 0:00:00.090 || Total: 0:02:56.234 }
+[2026-11-30 02:38:03] INFO: [CheckM - qa] Tabulating genome statistics.
+[2026-11-30 02:38:03] INFO: Calculating AAI between multi-copy marker genes.
+[2026-11-30 02:38:03] INFO: Reading HMM info from file.
+[2026-11-30 02:38:03] INFO: Parsing HMM hits to marker genes:
+[2026-11-30 02:38:03] INFO: { Current stage: 0:00:00.414 || Total: 0:02:56.649 }

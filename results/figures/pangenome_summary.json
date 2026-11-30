@@ -1,0 +1,107 @@
+{
+ "families": 2495,
+ "classes": {
+  "core": 1100,
+  "accessory": 839,
+  "singleton": 556
+ },
+ "genes_total": 20626,
+ "per_genome": {
+  "Methanothermobacter sp. THM-2": {
+   "genes": 1639,
+   "fams": 1620,
+   "core": 1100,
+   "acc": 493,
+   "sing": 27,
+   "sing_genes": 27
+  },
+  "M. wolfeii BSEL-1": {
+   "genes": 1746,
+   "fams": 1709,
+   "core": 1100,
+   "acc": 552,
+   "sing": 57,
+   "sing_genes": 57
+  },
+  "M. marburgensis Marburg": {
+   "genes": 1681,
+   "fams": 1659,
+   "core": 1100,
+   "acc": 538,
+   "sing": 21,
+   "sing_genes": 21
+  },
+  "Methanothermobacter sp. THM-1": {
+   "genes": 1675,
+   "fams": 1654,
+   "core": 1100,
+   "acc": 532,
+   "sing": 22,
+   "sing_genes": 23
+  },
+  "M. defluvii DSM 7466": {
+   "genes": 1734,
+   "fams": 1708,
+   "core": 1100,
+   "acc": 594,
+   "sing": 14,
+   "sing_genes": 14
+  },
+  "M. wolfeii SIV6": {
+   "genes": 1647,
+   "fams": 1627,
+   "core": 1100,
+   "acc": 514,
+   "sing": 13,
+   "sing_genes": 13
+  },
+  "M. thermautotrophicus \u0394H": {
+   "genes": 1797,
+   "fams": 1763,
+   "core": 1100,
+   "acc": 628,
+   "sing": 35,
+   "sing_genes": 35
+  },
+  "M. tenebrarum RMAS": {
+   "genes": 1589,
+   "fams": 1560,
+   "core": 1100,
+   "acc": 272,
+   "sing": 188,
+   "sing_genes": 198
+  },
+  "Methanothermobacter sp. KEPCO-2": {
+   "genes": 1770,
+   "fams": 1729,
+   "core": 1100,
+   "acc": 576,
+   "sing": 53,
+   "sing_genes": 54
+  },
+  "M. marburgensis Clermont": {
+   "genes": 1834,
+   "fams": 1803,
+   "core": 1100,
+   "acc": 629,
+   "sing": 74,
+   "sing_genes": 74
+  },
+  "Methanothermobacter sp. CaT2": {
+   "genes": 1742,
+   "fams": 1709,
+   "core": 1100,
+   "acc": 584,
+   "sing": 25,
+   "sing_genes": 26
+  },
+  "Methanothermobacter sp. KEPCO-1": {
+   "genes": 1772,
+   "fams": 1728,
+   "core": 1100,
+   "acc": 601,
+   "sing": 27,
+   "sing_genes": 36
+  }
+ }
+}

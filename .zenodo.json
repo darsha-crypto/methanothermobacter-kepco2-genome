@@ -1,0 +1,17 @@
+{
+  "title": "Complete genome and pangenome of the methanogen Methanothermobacter sp. KEPCO-2: code and tables",
+  "description": "Scripts, KBase workflow documentation, pangenome tables, ANI matrix, quality-control outputs and figures for the Scientific Data Data Descriptor on the thermophilic hydrogenotrophic methanogen Methanothermobacter sp. strain KEPCO-2 and a pangenome of 12 Methanothermobacter genomes.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Prabhaharan, Darsha", "affiliation": "Hanyang University"},
+    {"name": "Kim, Hyunjin", "affiliation": "University of Tübingen"},
+    {"name": "Jeon, Byeoung Seong", "affiliation": "Korea Institute of Ceramic Engineering & Technology"},
+    {"name": "Sang, Byoung-In", "affiliation": "Hanyang University"}
+  ],
+  "keywords": ["Methanothermobacter", "methanogen", "archaea", "genome", "pangenome", "PacBio", "KBase"],
+  "related_identifiers": [
+    {"identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1138625", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041228365.1", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

@@ -65,6 +65,9 @@ scripts/
   01_build_pangenome_tables.py   gene-family, presence/absence, Table 3 and shared-family tables
   02_make_pangenome_figures.py   pangenome figures (three layouts) and COG-category figure (Fig. 5)
   03_fastani_matrix.py           FastANI pairwise table and ANI matrix
+  04_draw_species_tree.py        Fig. 2 species tree
+  05_draw_genome_map.py          Fig. 1 circular genome map (needs pycirclize; assembly from GenBank CP166185.1)
+  06_draw_dram_summary.py        Fig. 3 DRAM metabolic summary
   kbase/export_pangenome.js      browser snippet used to export the KBase pangenome
 results/
   pangenome/   tables from script 01
@@ -81,7 +84,12 @@ conda activate kepco2-genome
 python scripts/01_build_pangenome_tables.py
 python scripts/02_make_pangenome_figures.py
 python scripts/03_fastani_matrix.py
+python scripts/04_draw_species_tree.py
+python scripts/05_draw_genome_map.py KEPCO-2.fasta <(zcat data/annotation/KEPCO-2_Prokka.gff.gz) results/figures/Fig1_genome_map
+python scripts/06_draw_dram_summary.py data/annotation/DRAM_product.tsv results/figures/Fig3_DRAM_summary
 ```
+
+`KEPCO-2.fasta` is GenBank CP166185.1 (or `KEPCO-2_Flye_assembly.fasta` from the Figshare record).
 
 Each script reads only from `data/` and writes to `results/`; it runs in seconds on a laptop.
 

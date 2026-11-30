@@ -6,3 +6,7 @@ dependencies:
   - numpy>=1.24
   - scipy>=1.10
   - matplotlib>=3.7
+  - biopython>=1.80
+  - pip
+  - pip:
+      - pycirclize>=1.0

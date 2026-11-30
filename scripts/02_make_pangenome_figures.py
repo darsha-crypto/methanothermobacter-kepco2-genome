@@ -220,12 +220,14 @@ def fig_cog():
     n = np.arange(1, nG + 1)
     for arr, col, lab in ((pan, "#33475b", "Pangenome"), (core, COL["core"], "Core genome")):
         lo, med, hi = np.percentile(arr, [2.5, 50, 97.5], axis=0)
-        axa.fill_between(n, lo, hi, color=col, alpha=0.25, lw=0); axa.plot(n, med, color=col, lw=1.2, marker="o", ms=2.2, label=lab)
+        axa.fill_between(n, lo, hi, color=col, alpha=0.25, lw=0); axa.plot(n, med, color=col, lw=1.2, marker="o", ms=2.2, label=lab, clip_on=False, zorder=3)
     gamma, logk = np.polyfit(np.log(n), np.log(np.median(pan, axis=0)), 1)
     axa.text(0.97, 0.52, f"Heaps' law: pan $\\propto$ N$^{{{gamma:.2f}}}$\n(γ > 0, open pangenome)", transform=axa.transAxes, ha="right", fontsize=6)
     axa.set_xlabel("Number of genomes", fontsize=7); axa.set_ylabel("Gene families", fontsize=7)
     axa.set_xticks([1, 3, 6, 9, 12]); axa.tick_params(labelsize=6.5); axa.spines[["top", "right"]].set_visible(False)
-    axa.set_ylim(0, None); axa.legend(frameon=False, fontsize=6.3, loc="lower right", bbox_to_anchor=(1.0, 0.0))
+    axa.set_xlim(1, 12); axa.set_ylim(0, 2500); axa.set_yticks(range(0, 2501, 500))
+    axa.tick_params(direction="in"); ax.tick_params(direction="in"); ax.tick_params(axis="x", length=0)
+    axa.legend(frameon=False, fontsize=6.3, loc="lower right", bbox_to_anchor=(1.0, 0.0))
     axa.text(-0.30, 1.02, "a", transform=axa.transAxes, fontsize=10, fontweight="bold")
     ax.text(-0.10, 1.02, "b", transform=ax.transAxes, fontsize=10, fontweight="bold")
     with open("Fig5a_accumulation_values.tsv", "w") as fh:
@@ -239,6 +241,8 @@ def fig_cog():
     ax.set_xticks(x); ax.set_xticklabels(present, fontsize=6.5)
     ax.set_ylabel("COG-annotated families (%)", fontsize=7); ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(labelsize=6.5)
+    ymax = 2 * np.ceil(max(max(v) for v in pct.values()) / 2)
+    ax.set_ylim(0, ymax); ax.set_yticks(np.arange(0, ymax + 1, 2)); ax.set_xlim(-0.5, len(present) - 0.5)
     ax.legend(frameon=False, fontsize=6, loc="upper right")
     # group brackets
     pos = 0

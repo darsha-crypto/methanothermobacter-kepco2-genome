@@ -38,16 +38,16 @@ ax = fig.add_axes([0.34, 0.13, 0.27, 0.80])
 y = range(len(mods))
 ax.barh(list(y), [100 * x for _, x in mods], color=[CAT[cat(k)] for k, _ in mods], height=0.68)
 for i, (k, x) in enumerate(mods):
-    ax.text(100 * x + 2, i, f"{100*x:.0f}%", va="center", fontsize=6.5)
+    ax.text(100 * x + 2, i, f"{100*x:.0f}%", va="center", fontsize=6.5, clip_on=False)
 ax.set_yticks(list(y)); ax.set_yticklabels([short.get(k, k) for k, _ in mods], fontsize=6.8)
-ax.set_xlim(0, 118); ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xlabel("Module completeness (%)", fontsize=7)
+ax.set_xlim(0, 100); ax.set_ylim(-0.5, len(mods) - 0.5); ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xlabel("Module completeness (%)", fontsize=7)
 for s in ("top", "right"): ax.spines[s].set_visible(False)
-ax.tick_params(axis="both", length=2, labelsize=6.5)
+ax.tick_params(axis="both", length=2, labelsize=6.5, direction="in"); ax.tick_params(axis="y", length=0)
 ax.set_title("a", loc="left", fontweight="bold", fontsize=9, x=-1.22)
 ax.legend(handles=[Patch(color=CAT["energy"], label="Methanogenesis and C$_1$ fixation"),
                    Patch(color=CAT["carbon"], label="Central carbon metabolism"),
                    Patch(color=CAT["etc"], label="ETC complexes")], frameon=False, fontsize=6.3, loc="lower right",
-          bbox_to_anchor=(1.12, 0.0))
+          bbox_to_anchor=(1.16, 0.0))
 lab = {"Methanogenesis and methanotrophy: Key functional gene": ("Methanogenesis", "Methyl-coenzyme M reductase (mcrA, 2 copies)"),
        "Methanogenesis and methanotrophy: putative but not defining CO2 => methane": ("Methanogenesis", "CO$_2$ → CH$_4$ (supporting genes)"),
        "Methanogenesis and methanotrophy: acetate => methane, pt 1": ("Methanogenesis", "Acetyl-CoA synthetase (acs; acetate → CH$_4$ part 1 only)"),

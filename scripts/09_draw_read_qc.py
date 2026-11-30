@@ -2,8 +2,8 @@
 """Fig. 7: length and quality distributions of the PacBio RS II subreads of strain KEPCO-2 before and after
 filtering with Filtlong, drawn from the FastQC v0.12.1 reports (fastqc_data.txt) produced in KBase.
 Summary statistics are in Table 1 of the manuscript and are deliberately not repeated here.
-Usage: python scripts/09_draw_read_qc.py data/read_qc/raw_subreads_fastqc_data.txt \
-           data/read_qc/filtered_subreads_fastqc_data.txt results/figures/Fig7_read_QC"""
+Usage: python scripts/09_draw_read_qc.py data/read_qc/raw_subreads_SRR29923067_fastqc_data.txt \
+           data/read_qc/filtered_subreads_SRR29923067_fastqc_data.txt results/figures/Fig7_read_QC"""
 import sys
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt

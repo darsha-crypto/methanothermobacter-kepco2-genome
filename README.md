@@ -71,7 +71,8 @@ scripts/
   06_draw_dram_summary.py        Fig. 3 DRAM metabolic summary
   07_methanogenesis_gene_matrix.py  methanogenesis / energy-conservation gene copies in the 12 genomes
   08_draw_methanogenesis_genes.py   Fig. 6 from that table
-  09_draw_read_qc.py             Fig. 7 read length and quality distributions (FastQC reports in data/read_qc)
+  09_draw_read_qc.py             Fig. 7 read length and quality distributions (FastQC reports of the SRA reads in data/read_qc;
+                                 kbase_merged_subreads/ holds the reports of the first KBase merge, kept for the record)
   kbase/export_pangenome.js      browser snippet used to export the KBase pangenome
 results/
   pangenome/   tables from script 01
@@ -94,7 +95,7 @@ python scripts/05_draw_genome_map.py KEPCO-2.fasta <(zcat data/annotation/KEPCO-
 python scripts/06_draw_dram_summary.py data/annotation/DRAM_product.tsv results/figures/Fig3_DRAM_summary
 python scripts/07_methanogenesis_gene_matrix.py
 python scripts/08_draw_methanogenesis_genes.py results/methanogenesis/gene_matrix_family.json results/figures/Fig6_methanogenesis_genes
-python scripts/09_draw_read_qc.py data/read_qc/raw_subreads_fastqc_data.txt data/read_qc/filtered_subreads_fastqc_data.txt results/figures/Fig7_read_QC
+python scripts/09_draw_read_qc.py data/read_qc/raw_subreads_SRR29923067_fastqc_data.txt data/read_qc/filtered_subreads_SRR29923067_fastqc_data.txt results/figures/Fig7_read_QC
 ```
 
 `KEPCO-2.fasta` is GenBank CP166185.1 (or `KEPCO-2_Flye_assembly.fasta` from the Figshare record).

@@ -24,6 +24,18 @@ references are `workspace/object/version`. Workspace 187207 holds the reads and 
 | Average nucleotide identity | Compute ANI with FastANI, FastANI app v0.1.3 (`5dc3c04`) | all-vs-all of the 12 pangenome genomes | report 194524/277/1 |
 | Species tree | Insert Set of Genomes Into SpeciesTree v2.2.0, SpeciesTreeBuilder v0.1.4 (`dce166f`) | 49 core COG families, 10 nearest public genomes, FastTree2 | 194524/269/1 → `Methanothermobacter_SpeciesTree_corrected` |
 
+## Reads from the SRA (November 2026)
+
+The SRA run SRR29923067 holds 165,146 of the 168,768 subreads above. For the manuscript, the read
+statistics (Table 1) and Fig. 7 were recomputed from the SRA reads, and the assembly was checked:
+
+| Step | KBase app | Input → output |
+|---|---|---|
+| Import SRR29923067 | Import SRA File as Reads From Web, kb_uploadmethods (`5b93464`) | NCBI SRA → `KEPCO-2_SRA_SRR29923067` 194524/284/1 (165,146 reads; 1,483,215,837 bases; read N50 12,329 bp) |
+| Read quality | FastQC v0.12.1, kb_fastqc (`7e67f70`) | 194524/284/1 → report 194524/288/1; filtered reads → report 194524/289/1 |
+| Read filtering | Filtlong v0.2.1 as above | 194524/284/1 → `KEPCO-2_SRA_filtlong.reads` 194524/286/1 (30,331 reads; 500,019,083 bases; N50 16,694 bp) |
+| Re-assembly check | Flye v2.9.4 as above | 194524/286/1 → `KEPCO-2_SRA_flye.contigs` (1 circular contig, 1,722,551 bp, mean coverage 236×); differs from CP166185.1 at 19 single-base indels in G/C homopolymers |
+
 ## Correction made in November 2026
 
 The first pangenome (194524/138/1, 2,518 families) contained a genome labelled

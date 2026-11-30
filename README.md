@@ -17,7 +17,7 @@ step (`docs/kbase_workflow.md`).
 |---|---|
 | Raw PacBio RS II subreads | NCBI SRA, study SRP521482 (run SRR29923067), BioProject PRJNA1138625, BioSample SAMN42723707 |
 | Genome assembly | GenBank CP166185.1, assembly GCA_041228365.1 |
-| Annotations (Prokka, RASTtk, protein domains, DRAM, HMMER screens), QC reports, pangenome tables, ANI and species tree | Figshare, DOI to be added |
+| Annotations (Prokka, RASTtk, protein domains, DRAM, HMMER screens), QC reports, pangenome tables, ANI and species tree | Figshare, https://doi.org/10.6084/m9.figshare.35154205 (public on publication) |
 | KBase Narrative | KBase workspace 194524 (assembly in workspace 187207) |
 
 ## Genome at a glance

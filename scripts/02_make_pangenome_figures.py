@@ -208,13 +208,38 @@ def fig_cog():
     tot = {s: sum(1 for j in range(len(F)) if cls[j] == s) for s in sets}
     ann = {s: sum(1 for j in range(len(F)) if cls[j] == s and fam_cat[j]) for s in sets}
     pct = {s: [100 * sum(1 for j in range(len(F)) if cls[j] == s and fam_cat[j] == c) / max(ann[s], 1) for c in present] for s in sets}
-    fig, ax = plt.subplots(figsize=(7.2, 3.6))
+    fig = plt.figure(figsize=(7.2, 3.4))
+    axa = fig.add_axes([0.07, 0.25, 0.25, 0.68]); ax = fig.add_axes([0.40, 0.25, 0.59, 0.68])
+    # ---- a: accumulation curves (1,000 random genome orders)
+    rng = np.random.default_rng(1); Pb = P.astype(bool); nG = Pb.shape[0]
+    pan = np.zeros((1000, nG)); core = np.zeros((1000, nG))
+    for r in range(1000):
+        o = rng.permutation(nG); cum_any = np.zeros(Pb.shape[1], bool); cum_all = np.ones(Pb.shape[1], bool)
+        for k, gi in enumerate(o):
+            cum_any |= Pb[gi]; cum_all &= Pb[gi]; pan[r, k] = cum_any.sum(); core[r, k] = cum_all.sum()
+    n = np.arange(1, nG + 1)
+    for arr, col, lab in ((pan, "#33475b", "Pangenome"), (core, COL["core"], "Core genome")):
+        lo, med, hi = np.percentile(arr, [2.5, 50, 97.5], axis=0)
+        axa.fill_between(n, lo, hi, color=col, alpha=0.25, lw=0); axa.plot(n, med, color=col, lw=1.2, marker="o", ms=2.2, label=lab)
+    gamma, logk = np.polyfit(np.log(n), np.log(np.median(pan, axis=0)), 1)
+    axa.text(0.97, 0.52, f"Heaps' law: pan $\\propto$ N$^{{{gamma:.2f}}}$\n(γ > 0, open pangenome)", transform=axa.transAxes, ha="right", fontsize=6)
+    axa.set_xlabel("Number of genomes", fontsize=7); axa.set_ylabel("Gene families", fontsize=7)
+    axa.set_xticks([1, 3, 6, 9, 12]); axa.tick_params(labelsize=6.5); axa.spines[["top", "right"]].set_visible(False)
+    axa.set_ylim(0, None); axa.legend(frameon=False, fontsize=6.3, loc="lower right", bbox_to_anchor=(1.0, 0.0))
+    axa.text(-0.30, 1.02, "a", transform=axa.transAxes, fontsize=10, fontweight="bold")
+    ax.text(-0.10, 1.02, "b", transform=ax.transAxes, fontsize=10, fontweight="bold")
+    with open("Fig5a_accumulation_values.tsv", "w") as fh:
+        fh.write("n_genomes\tpan_median\tpan_2.5\tpan_97.5\tcore_median\tcore_2.5\tcore_97.5\n")
+        for k in range(nG):
+            fh.write(f"{k+1}\t" + "\t".join(f"{v:.0f}" for v in (*np.percentile(pan[:, k], [50, 2.5, 97.5]), *np.percentile(core[:, k], [50, 2.5, 97.5]))) + "\n")
+        fh.write(f"# Heaps' law exponent gamma (pan = k*N^gamma, fit to medians) = {gamma:.3f}\n")
     x = np.arange(len(present)); w = 0.27
     for k, s in enumerate(sets):
-        ax.bar(x + (k - 1) * w, pct[s], w, color=COL[s], label=f"{s} ({ann[s]:,} of {tot[s]:,} families with a COG)")
+        ax.bar(x + (k - 1) * w, pct[s], w, color=COL[s], label=f"{s.replace('singleton', 'genome-specific')} ({ann[s]:,} of {tot[s]:,} families with a COG)")
     ax.set_xticks(x); ax.set_xticklabels(present, fontsize=6.5)
-    ax.set_ylabel("Families in the set (%)"); ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(frameon=False, fontsize=6.3, loc="upper right")
+    ax.set_ylabel("COG-annotated families (%)", fontsize=7); ax.spines[["top", "right"]].set_visible(False)
+    ax.tick_params(labelsize=6.5)
+    ax.legend(frameon=False, fontsize=6, loc="upper right")
     # group brackets
     pos = 0
     for name, cs in groups:
@@ -222,9 +247,8 @@ def fig_cog():
         if not k: continue
         a, b = pos - 0.4, pos + len(k) - 0.6
         ax.annotate("", xy=(a, -0.16), xytext=(b, -0.16), xycoords=("data", "axes fraction"), arrowprops=dict(arrowstyle="-", lw=0.6))
-        ax.text((a + b) / 2, -0.21, name, transform=ax.get_xaxis_transform(), ha="center", va="top", fontsize=6)
+        ax.text((a + b) / 2, -0.21, name.replace("Information storage and processing", "Information storage\nand processing").replace("Cellular processes and signalling", "Cellular processes\nand signalling"), transform=ax.get_xaxis_transform(), ha="center", va="top", fontsize=6)
         pos += len(k)
-    fig.subplots_adjust(bottom=0.25)
     save(fig, "Fig5_COG_categories")
     rows = [["COG category", "Description"] + [f"{s} (%)" for s in sets]] + [[c, fun.get(c, "")] + [round(pct[s][i], 1) for s in sets] for i, c in enumerate(present)]
     import csv

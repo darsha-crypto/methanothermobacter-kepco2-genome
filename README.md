@@ -34,7 +34,8 @@ step (`docs/kbase_workflow.md`).
 
 ## Pangenome of 12 *Methanothermobacter* genomes
 
-OrthoMCL (KBase) on RASTtk annotations of the 12 genomes in `data/genomes.tsv`:
+OrthoMCL (KBase) on RASTtk annotations of the 12 genomes in `data/genomes.tsv`
+(Heaps' law exponent γ = 0.16, open pangenome; `results/figures/Fig5a_accumulation_values.tsv`):
 20,626 protein-coding genes in **2,495 gene families** — **1,100 core** (all 12 genomes),
 839 accessory and 556 genome-specific. KEPCO-2 has 1,770 genes in 1,729 families, 53 of them
 genome-specific. Per-genome values (Table 3) are in `results/pangenome/Pangenome_per_genome_summary_Table3.tsv`.
@@ -68,11 +69,14 @@ scripts/
   04_draw_species_tree.py        Fig. 2 species tree
   05_draw_genome_map.py          Fig. 1 circular genome map (needs pycirclize; assembly from GenBank CP166185.1)
   06_draw_dram_summary.py        Fig. 3 DRAM metabolic summary
+  07_methanogenesis_gene_matrix.py  methanogenesis / energy-conservation gene copies in the 12 genomes
+  08_draw_methanogenesis_genes.py   Fig. 6 from that table
   kbase/export_pangenome.js      browser snippet used to export the KBase pangenome
 results/
   pangenome/   tables from script 01
   figures/     PNG (600 dpi), PDF and SVG from script 02
   ani/         tables from script 03
+  methanogenesis/  gene-copy table behind Fig. 6
   qc/          Flye, QUAST, CheckM and GTDB-Tk outputs
 ```
 
@@ -87,6 +91,8 @@ python scripts/03_fastani_matrix.py
 python scripts/04_draw_species_tree.py
 python scripts/05_draw_genome_map.py KEPCO-2.fasta <(zcat data/annotation/KEPCO-2_Prokka.gff.gz) results/figures/Fig1_genome_map
 python scripts/06_draw_dram_summary.py data/annotation/DRAM_product.tsv results/figures/Fig3_DRAM_summary
+python scripts/07_methanogenesis_gene_matrix.py
+python scripts/08_draw_methanogenesis_genes.py results/methanogenesis/gene_matrix_family.json results/figures/Fig6_methanogenesis_genes
 ```
 
 `KEPCO-2.fasta` is GenBank CP166185.1 (or `KEPCO-2_Flye_assembly.fasta` from the Figshare record).

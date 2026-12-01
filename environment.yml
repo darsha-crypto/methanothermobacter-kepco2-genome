@@ -10,3 +10,4 @@ dependencies:
   - pip
   - pip:
       - pycirclize>=1.0
+      - mappy>=2.26

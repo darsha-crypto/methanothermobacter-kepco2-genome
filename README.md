@@ -73,11 +73,15 @@ scripts/
   08_draw_methanogenesis_genes.py   Fig. 6 from that table
   09_draw_read_qc.py             Fig. 7 read length and quality distributions (FastQC reports of the SRA reads in data/read_qc;
                                  kbase_merged_subreads/ holds the reports of the first KBase merge, kept for the record)
+  10_draw_read_depth.py          Fig. 8 read depth along the chromosome (technical validation)
+  11_map_reads_depth.py          maps the SRA subreads (SRR29923067) to CP166185.1 with minimap2 (mappy, map-pb)
+                                 and writes the 1-kb depth table and mapping statistics (results/read_mapping/)
   kbase/export_pangenome.js      browser snippet used to export the KBase pangenome
 results/
   pangenome/   tables from script 01
   figures/     PNG (600 dpi), PDF and SVG from script 02
   ani/         tables from script 03
+  read_mapping/  depth per 1 kb and mapping statistics from script 11 (94.4% of subreads mapped; mean depth 617x)
   methanogenesis/  gene-copy table behind Fig. 6
   qc/          Flye, QUAST, CheckM and GTDB-Tk outputs
 ```
@@ -96,6 +100,8 @@ python scripts/06_draw_dram_summary.py data/annotation/DRAM_product.tsv results/
 python scripts/07_methanogenesis_gene_matrix.py
 python scripts/08_draw_methanogenesis_genes.py results/methanogenesis/gene_matrix_family.json results/figures/Fig6_methanogenesis_genes
 python scripts/09_draw_read_qc.py data/read_qc/raw_subreads_SRR29923067_fastqc_data.txt data/read_qc/filtered_subreads_SRR29923067_fastqc_data.txt results/figures/Fig7_read_QC
+python scripts/11_map_reads_depth.py KEPCO-2.fasta SRR29923067.fasta.gz results/read_mapping/KEPCO-2_SRR29923067   # ~1 h, needs the SRA reads
+python scripts/10_draw_read_depth.py results/read_mapping/KEPCO-2_SRR29923067 results/figures/Fig8_read_depth
 ```
 
 `KEPCO-2.fasta` is GenBank CP166185.1 (or `KEPCO-2_Flye_assembly.fasta` from the Figshare record).

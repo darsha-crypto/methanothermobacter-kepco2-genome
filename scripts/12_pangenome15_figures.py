@@ -201,8 +201,11 @@ for cl in tree.get_nonterminals():
 for line in ax.get_lines(): line.set_linewidth(0.8)
 for coll in ax.collections: coll.set_linewidth(0.8)
 ax.set_xlim(-xmax * 0.02, xmax * 1.6); ax.set_ylim(len(ys) + 0.8, 0.2)
-for s in ("top", "right", "left"): ax.spines[s].set_visible(False)
-ax.set_yticks([]); ax.set_ylabel(""); ax.set_xlabel("Substitutions per site", fontsize=7); ax.tick_params(axis="x", labelsize=6)
+for s in ("top", "right", "left", "bottom"): ax.spines[s].set_visible(False)
+ax.set_yticks([]); ax.set_ylabel(""); ax.set_xticks([]); ax.set_xlabel("")
+SB = 0.05; yb = len(ys) + 0.35  # scale bar: 0.05 substitutions per site
+ax.plot([0, SB], [yb, yb], color="black", lw=0.9, solid_capstyle="butt")
+ax.text(SB / 2, yb - 0.25, f"{SB:g}", ha="center", va="bottom", fontsize=6)
 ax.text(-0.02, 1.0, "a", transform=ax.transAxes, fontsize=10, fontweight="bold", va="top")
 idx = [gi[k] for k in ORDER]
 Am = np.array([[np.nan if v is None else v for v in r] for r in D["ani"]])[np.ix_(idx, idx)]

@@ -4,7 +4,9 @@
 The subreads of the SRA run were mapped to the GenBank assembly with minimap2 (mappy 2.31, preset map-pb; primary
 alignments with MAPQ >= 0) by scripts/mapcov.py, which writes <prefix>_depth_1kb.tsv and <prefix>_stats.json.
 
-Usage: python scripts/10_draw_read_depth.py <prefix> <out_prefix> [label-for-contig=...]
+Panel c (optional): BUSCO v5 results, given as busco=<short_summary.txt>,<short_summary.txt>,...
+
+Usage: python scripts/10_draw_read_depth.py <prefix> <out_prefix> [label-for-contig=...] [busco=a.txt,b.txt]
 """
 import sys, json, csv, math
 import numpy as np
@@ -19,6 +21,7 @@ plt.rcParams.update({"font.family": next((f for f in ("Arial", "Liberation Sans"
                      "xtick.major.width": 0.6, "ytick.major.width": 0.6, "xtick.direction": "in", "ytick.direction": "in"})
 pre, out = sys.argv[1], sys.argv[2]
 labels = dict(a.split("=", 1) for a in sys.argv[3:])
+BUSCO = [b for b in labels.pop("busco", "").split(",") if b]
 S = json.load(open(pre + "_stats.json"))
 rows = list(csv.DictReader(open(pre + "_depth_1kb.tsv"), delimiter="\t"))
 contigs = list(dict.fromkeys(r["contig"] for r in rows))
@@ -38,8 +41,10 @@ def nice_top(v, steps=(1, 2, 2.5, 5, 10)):
 
 n = len(contigs)
 widths = [max(1.0, int(S["per_contig"][c]["length"]) / 1e6) for c in contigs]
-fig = plt.figure(figsize=(7.09, 2.3))
-gs = fig.add_gridspec(1, n + 1, width_ratios=[w * 3 for w in widths] + [1.4], wspace=0.32, left=0.09, right=0.98, bottom=0.2, top=0.86)
+H = 3.75 if BUSCO else 2.3
+fig = plt.figure(figsize=(7.09, H))
+top_b = 1 - (0.14 * 2.3 / H); bot_b = (1 - (0.8 * 2.3 / H)) if BUSCO else 0.2
+gs = fig.add_gridspec(1, n + 1, width_ratios=[w * 3 for w in widths] + [1.4], wspace=0.32, left=0.09, right=0.98, bottom=bot_b, top=top_b)
 allv = [float(r["mean_depth"]) for r in rows]
 ytop, ystep = nice_top(max(allv))
 for k, c in enumerate(contigs):
@@ -79,6 +84,26 @@ xt, xs = nice_top(pct.max())
 ax.set_xlim(0, xt); ax.set_xticks(np.arange(0, xt + 1e-9, xs)); ax.set_ylim(0, ytop); ax.set_yticks(np.arange(0, ytop + 1e-9, ystep)); ax.set_yticklabels([])
 ax.set_xlabel("Windows (%)"); ax.spines[["top", "right"]].set_visible(False)
 ax.text(-0.1, 1.06, "abcdef"[n], transform=ax.transAxes, fontsize=10, fontweight="bold", va="bottom")
+if BUSCO:
+    import re
+    axc = fig.add_axes([0.19, 0.10, 0.50, 0.14])
+    cats = [("S", "Complete, single-copy", COL), ("D", "Complete, duplicated", "#1b4f5c"), ("F", "Fragmented", "#e6a23c"), ("M", "Missing", "#c0392b")]
+    names = []
+    for i, f in enumerate(BUSCO):
+        txt = open(f).read()
+        m = re.search(r"C:([\d.]+)%\[S:([\d.]+)%,D:([\d.]+)%\],F:([\d.]+)%,M:([\d.]+)%,n:(\d+)", txt)
+        C, Sv, Dv, Fv, Mv, N = m.groups(); vals = dict(S=float(Sv), D=float(Dv), F=float(Fv), M=float(Mv))
+        lin = re.search(r"lineage dataset is: (\S+)", txt).group(1)
+        left = 0
+        for k, lab, col in cats:
+            axc.barh(i, vals[k], left=left, color=col, height=0.6, label=lab if i == 0 else None); left += vals[k]
+        axc.text(101, i, f"C {C}%  (S {Sv}%, D {Dv}%), F {Fv}%, M {Mv}%; n = {int(N):,}", va="center", fontsize=6)
+        names.append(lin)
+    axc.set_yticks(range(len(names))); axc.set_yticklabels(names, fontsize=6.5); axc.invert_yaxis()
+    axc.set_xlim(0, 100); axc.set_xticks(range(0, 101, 20)); axc.set_xlabel("BUSCO markers (%)")
+    axc.spines[["top", "right"]].set_visible(False)
+    axc.legend(ncol=4, frameon=False, fontsize=6, loc="lower left", bbox_to_anchor=(0.0, 1.02), handlelength=1.2, columnspacing=1.0)
+    fig.text(0.02, 0.10 + 0.14 + 0.07, "c", fontsize=10, fontweight="bold", va="bottom")
 for ext in ("png", "pdf", "svg"):
     fig.savefig(f"{out}.{ext}", dpi=600 if ext == "png" else None)
 print("saved", out)

@@ -50,3 +50,21 @@ this repository come from the corrected analysis.
 `scripts/kbase/export_pangenome.js` is the snippet used in the browser console of the Narrative
 (signed in) to export the pangenome families and per-gene COG hits to
 `data/pangenome_kbase_export.json.gz` and `data/pangenome_family_members_kbase.tsv.gz`.
+
+
+## 15-genome pangenome (4 December 2026, version 1.1.0)
+
+| Step | App and version | Parameters | Objects |
+|---|---|---|---|
+| Genome sequences | GenBank FASTA uploaded to the staging area, Import FASTA File as Assembly from Staging Area, kb_uploadmethods v1.0.57 | min contig length 500 | `pg15_<accession>_<strain>.assembly`, 194524/292-320 |
+| Annotation | Annotate Genome/Assembly with RASTtk v1.073, RAST_SDK v1.9.5 | domain A, genetic code 11 | `pg15_<accession>_<strain>.RAST`, 194524/322-378 |
+| COG hits | Annotate Domains in a Genome v1.0.10 | KBasePublicGeneDomains/COGs-1.0-3.19-only | `pg15_*.COG` |
+| Genome set | Build GenomeSet, kb_SetUtilities | the 15 RASTtk genomes | `Methanothermobacter_15_genomeset` 194524/380/1 |
+| Pangenome | Build Pangenome with OrthoMCL v2.0, PangenomeOrthomcl v0.0.8 | defaults | `Methanothermobacter_15_Pangenome` 194524/388/1 (3,699 families, 27,563 genes) |
+| ANI | Compute ANI with FastANI, FastANI app v0.1.3 | all-vs-all of the 15 assemblies | report 194524/386/1 |
+| Species tree | Insert Set of Genomes Into SpeciesTree v2.2.0, SpeciesTreeBuilder v0.1.4 | 10 neighbours | `Methanothermobacter_15_SpeciesTree` |
+
+Genome set rule: type strains of all described species with a genome, plus every complete genome of a cultured
+strain, excluding metagenome-assembled genomes (NCBI Assembly, 4 December 2026). Excluded isolates:
+WHS, K4, DSM 3267 and *M. tenebrarum* MCM B 1447 (not complete), EMTCatA1 (assembled from a metagenome),
+*M. marburgensis* Clermont and *M. wolfeii* BSEL-1 (draft, not type strains).
